@@ -1,3 +1,11 @@
 Windows DRBD User's Guide
 
 https://mantech.jira.com/wiki/display/WDRBDV9/ (korean)
+
+http://www.drbd.org/en/doc/users-guide-90 (linbit drbd9 users guide)
+
+WDRBD is almost same with DRBD's configuration except for Windows OS dependency.
+
+We expect that you contribute to translate DRBD's manual to WDRBD.
+
+Have a nice WDRBD's life.
