@@ -55,18 +55,18 @@
 - next, you should initial full-sync on node1
 - drbdadm primary --force r0
 
-	r0 role:Primary
-  	  disk:UpToDate
-  	  node2 role:Secondary
-    	    replication:SyncSource peer-disk:Inconsistent done:0.68
+	    r0 role:Primary
+  	      disk:UpToDate
+  	      node2 role:Secondary
+    	        replication:SyncSource peer-disk:Inconsistent done:0.68
 
 - full-sync is progressed, finally sync will be done.
 
-	C:\Users\wdrbd>drbdadm status r0
-	r0 role:Primary
-  	  disk:UpToDate
-  	  node2 role:Secondary
-    	    peer-disk:UpToDate
+	    C:\Users\wdrbd>drbdadm status r0
+	    r0 role:Primary
+  	      disk:UpToDate
+  	      node2 role:Secondary
+    	        peer-disk:UpToDate
 
 
 - node1,node2 disk states are UptoDate.
