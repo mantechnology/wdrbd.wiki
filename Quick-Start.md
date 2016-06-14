@@ -46,11 +46,11 @@
 - drbdadm status r0
 - if next output is printed, two nodes is connected with Inconsistent disk state.
 
-	C:\Users\wdrbd>drbdadm status r0
-	r0 role:Secondary
-  	  disk:Inconsistent
-  	  node2 role:Secondary
-    	    peer-disk:Inconsistent
+	    C:\Users\wdrbd>drbdadm status r0
+	    r0 role:Secondary
+  	      disk:Inconsistent
+  	      node2 role:Secondary
+    	        peer-disk:Inconsistent
 
 - next, you should initial full-sync on node1
 - drbdadm primary --force r0
