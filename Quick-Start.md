@@ -14,6 +14,7 @@
 - according to next configuration, edit r0.res
 
 	    resource r0 {
+
   		on node1 {
 	     		device    e  minor 2;
      			disk      e;
