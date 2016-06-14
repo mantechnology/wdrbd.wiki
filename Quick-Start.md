@@ -13,21 +13,23 @@
 - open program files/drbd/etc/drbd.d/r0.res file, if doesn't exist, rename a r0.res.sample to r0.res
 - according to next configuration, edit r0.res
 
-`resource r0 {`
-  `on node1 {`
-     `device    e  minor 2;`
-     `disk      e;`
-     `meta-disk m "c:/r0_meta.vhd";`
-     `address   10.10.0.244:7789;`
-  `}`
+_resource r0 {_
+  _on node1 {_
+     _device    e  minor 2;_
+     _disk      e;_
+     _meta-disk m "c:/r0_meta.vhd";_
+     _address   10.10.0.244:7789;_
+  _}_
 
-  `on node2  {`
-     `device    e minor 2;`
-     `disk      e;`
-     `meta-disk m "c:/r0_meta.vhd";`
-     `address   10.10.0.246:7789;`
-  `}`
-`}`
+  _on node2  {_
+     _device    e minor 2;_
+     _disk      e;_
+     _meta-disk m "c:/r0_meta.vhd";_
+     _address   10.10.0.246:7789;_
+  _}_
+_}_
+
+
 
 ##### init
 
