@@ -1,7 +1,7 @@
 ##### Ready
 - 2 node replication Environment
 - Windows Server 2008 R2(7,8,8.1,10) or higher 
-- each node should have a replication volume(e:)
+- each node should have a replication volume(letter e:, size:5G)
 - each node should be connected to each other physical LAN or VM Network Environment
 - IP Address / Host name is configured. (static IP Address is recommended)
 
@@ -31,9 +31,46 @@
 
 	    }
 
+- node1,node2 in the configurations means hostname.
+- this should be done on each nodes.
+
 
 ##### init
+- open command line with admin privilege.
+- drbdadm create-md r0 on each nodes
+- at this pont, initialize is done.
 
 ##### operate
+- drbdadm up r0 on node1
+- drbdadm up r0 on node2
+- drbdadm status r0
+- if next output is printed, two nodes is connected with Inconsistent disk state.
 
-##### trouble shooting
+	C:\Users\wdrbd>drbdadm status r0
+	r0 role:Secondary
+  	  disk:Inconsistent
+  	  node2 role:Secondary
+    	    peer-disk:Inconsistent
+
+- next, you should initial full-sync on node1
+- drbdadm primary --force r0
+
+	r0 role:Primary
+  	  disk:UpToDate
+  	  node2 role:Secondary
+    	    replication:SyncSource peer-disk:Inconsistent done:0.68
+
+- full-sync is progressed, finally sync will be done.
+
+	C:\Users\wdrbd>drbdadm status r0
+	r0 role:Primary
+  	  disk:UpToDate
+  	  node2 role:Secondary
+    	    peer-disk:UpToDate
+
+
+- node1,node2 disk states are UptoDate.
+- Now, enjoy your WDRBD's life.
+
+
+
