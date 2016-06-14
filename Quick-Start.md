@@ -19,14 +19,14 @@
 	     		device    e  minor 2;
      			disk      e;
      			meta-disk m "c:/r0_meta.vhd";
-     			address   10.10.0.244:7789;
+     			address   10.10.0.1:7789;
   		}
 
   		on node2  {
      			device    e minor 2;
      			disk      e;
      			meta-disk m "c:/r0_meta.vhd";
-     			address   10.10.0.246:7789;
+     			address   10.10.0.2:7789;
   		}
 
 	    }
