@@ -1,12 +1,12 @@
-### Ready
+##### Ready
 2 node replication Environment
 
-### install
+##### install
 
-### config
+##### config
 
-### init
+##### init
 
-### operate
+##### operate
 
-### trouble shooting
+##### trouble shooting
