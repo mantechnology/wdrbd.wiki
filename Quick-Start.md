@@ -38,7 +38,7 @@
 ##### init
 - open command line with admin privilege.
 - drbdadm create-md r0 on each nodes
-- at this pont, initialize is done.
+- at this point, initialize is done.
 
 ##### operate
 - drbdadm up r0 on node1
