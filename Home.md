@@ -1,3 +1,4 @@
-https://github.com/mantechnology/wdrbd.wiki.git
+https://github.com/mantechnology/wdrbd/wiki/Quick-Start
+
 
 
