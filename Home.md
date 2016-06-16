@@ -1,1 +1,3 @@
-# Welcome to the wdrbd wiki!
+https://github.com/mantechnology/wdrbd.wiki.git
+
+
