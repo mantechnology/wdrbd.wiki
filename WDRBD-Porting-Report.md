@@ -31,6 +31,8 @@ our concern is read/write Block I/O for Disk. Windows Block I/O is described wit
 
 ### Local I/O Flow
 
+A Block I/O is dispatched to WDRBD's I/O dispatch routines, queueing to volume thread's queue sequentially, dequeueing it at volume's thread, and finally delivered to drbd_sender
+
 ![](https://github.com/mantechnology/wdrbd/blob/master/doc/img/LocalIO_flow.png)
 
 ### Key Features
