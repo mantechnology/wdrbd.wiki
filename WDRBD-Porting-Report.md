@@ -19,6 +19,14 @@ This architectures are equally applicable in the windows from desktop to server 
 
 ![](https://github.com/mantechnology/wdrbd/blob/master/doc/img/WDRBD_Archi.png)
 
+### Block I/O cases
+
+![](https://github.com/mantechnology/wdrbd/blob/master/doc/img/BlockIO_cases.png)
+
+### Local I/O Flow
+
+![](https://github.com/mantechnology/wdrbd/blob/master/doc/img/LocalIO_flow.png)
+
 ### Key Features
 We are focused on compatibility and stability than on porting all DRBD features. Therefore, the functions which importance is not high are not included in the current version .
 Ported Windows platforms will vary as follows:
