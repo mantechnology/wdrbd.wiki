@@ -44,7 +44,7 @@ our concern is read/write Block I/O for Disk. Windows Block I/O is described wit
 
 ### Local I/O Flow
 
-A Block I/O is dispatched to WDRBD's I/O dispatch routines, queued to volume's queue sequentially, dequeued it at volume thread worker, and finally delivered to DRBD engine. DRBD engine's entry is drbd_make_request. the following picture describes a local Block I/O flow.
+A Block I/O(IRP) is dispatched to Volume Upper Filter's I/O dispatch routines. A Dispatched IRP is queued to volume's queue sequentially, dequeued it at volume thread worker, and finally delivered to DRBD engine.(DRBD engine's entry is drbd_make_request) the following picture describes a local Block I/O flow in WDRBD.
 
 ![](https://github.com/mantechnology/wdrbd/blob/master/doc/img/LocalIO_flow.png)
 
