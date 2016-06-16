@@ -1,4 +1,3 @@
-## Windows DRBD User's Guide
 
 [Windows DRBD User's Guide (Korean)](https://mantech.jira.com/wiki/display/WDRBDV9/)
 
