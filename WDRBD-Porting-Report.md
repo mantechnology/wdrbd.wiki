@@ -19,9 +19,13 @@ This architectures are equally applicable in the windows from desktop to server 
 
 ![](https://github.com/mantechnology/wdrbd/blob/master/doc/img/WDRBD_Archi.png)
 
+
 ### Block I/O cases
 
 ![](https://github.com/mantechnology/wdrbd/blob/master/doc/img/BlockIO_cases.png)
+
+
+
 
 ### Local I/O Flow
 
