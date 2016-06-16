@@ -19,22 +19,6 @@ This architectures are equally applicable in the windows from desktop to server 
 
 ![](https://github.com/mantechnology/wdrbd/blob/master/doc/img/WDRBD_Archi.png)
 
-
-### Block I/O cases
-
-our concern is read/write Block I/O for Disk. Windows Block I/O is described with IRP(I/O Request Packet), and the size of block I/O(IRP) is different with Linux BIO. actually, Linux BIO's data block size is maximum 1 MB, but Windows's Block I/O size is over 1 MB.
-
-![](https://github.com/mantechnology/wdrbd/blob/master/doc/img/BlockIO_cases.png)
-
-
-
-
-### Local I/O Flow
-
-A Block I/O is dispatched to WDRBD's I/O dispatch routines, queued to volume's queue sequentially, dequeued it at volume thread worker, and finally delivered to DRBD engine.
-
-![](https://github.com/mantechnology/wdrbd/blob/master/doc/img/LocalIO_flow.png)
-
 ### Key Features
 We are focused on compatibility and stability than on porting all DRBD features. Therefore, the functions which importance is not high are not included in the current version .
 Ported Windows platforms will vary as follows:
@@ -48,6 +32,24 @@ Important porting issues are as follows:
 - Windows Kernel Socket
 - TCP send buffering for congestion pull-ahead mode
 - Netlink for Windows
+
+
+### Block I/O cases
+
+our concern is read/write Block I/O for Disk. Windows Block I/O is described with IRP(I/O Request Packet), and the size of block I/O(IRP) is different with Linux BIO. actually, Linux BIO's data block size is maximum 1 MB, but Windows's Block I/O size is over 1 MB.
+
+![](https://github.com/mantechnology/wdrbd/blob/master/doc/img/BlockIO_cases.png)
+
+
+
+
+### Local I/O Flow
+
+A Block I/O is dispatched to WDRBD's I/O dispatch routines, queued to volume's queue sequentially, dequeued it at volume thread worker, and finally delivered to DRBD engine. DRBD engine's entry is drbd_make_request. the following picture describes a local Block I/O flow.
+
+![](https://github.com/mantechnology/wdrbd/blob/master/doc/img/LocalIO_flow.png)
+
+
 
 ### Verifications
 
