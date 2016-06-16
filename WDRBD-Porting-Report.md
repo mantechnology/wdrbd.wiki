@@ -18,3 +18,25 @@ The CLI is communicating with the engine with Windows socket like a Linux netlin
 This architectures are equally applicable in the windows from desktop to server operation system.
 
 ![](https://github.com/mantechnology/wdrbd/blob/master/doc/img/WDRBD_Archi.png)
+
+### Key Features
+We are focused on compatibility and stability than on porting all DRBD features. Therefore, the functions which importance is not high are not included in the current version .
+Ported Windows platforms will vary as follows:
+Windows 7, 8, 2008R2, 2012R2 include 32bit/64bit 
+
+### Major Porting Issues
+Important porting issues are as follows:
+- Windows upper volume filter driver
+- Supports sched() primitive
+- I/O requests over 1MB size
+- Windows Kernel Socket
+- TCP send buffering for congestion pull-ahead mode
+- Netlink for Windows
+
+### Verifications
+
+### Performance
+
+### Plans
+- Fast initial fullsync(excepting NTFS unused free block)
+- Supports Windows HA cluster
