@@ -22,6 +22,8 @@ This architectures are equally applicable in the windows from desktop to server 
 
 ### Block I/O cases
 
+our concern is read/write Block I/O for Disk. Windows Block I/O is described with IRP(I/O Request Packet), and the size of block I/O(IRP) is different with Linux BIO. actually, Linux BIO's data block size is maximum 1 MB, but Windows's Block I/O size is over 1 MB.
+
 ![](https://github.com/mantechnology/wdrbd/blob/master/doc/img/BlockIO_cases.png)
 
 
