@@ -2,6 +2,6 @@
 
 ### [WDRBD Porting Report](https://github.com/mantechnology/wdrbd/wiki/WDRBD-Porting-Report)
 
-### [Windows DRBD User's Guide](https://github.com/mantechnology/wdrbd/wiki/Windows-DRBD-User's-Guide)
+### [WDRBD User's Guide](https://github.com/mantechnology/wdrbd/wiki/Windows-DRBD-User's-Guide)
 
 
