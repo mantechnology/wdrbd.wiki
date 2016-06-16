@@ -17,3 +17,4 @@ The volume filter driver is installed between Filesystem (NTFS / ReFS) and Volum
 The CLI is communicating with the engine with Windows socket like a Linux netlink program .
 This architectures are equally applicable in the windows from desktop to server operation system.
 
+![](wdrbd/doc/img/WDRBD_Archi.png)
