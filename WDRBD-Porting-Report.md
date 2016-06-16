@@ -18,4 +18,3 @@ The CLI is communicating with the engine with Windows socket like a Linux netlin
 This architectures are equally applicable in the windows from desktop to server operation system.
 
 [[ doc/img/WDRBD_Archi.png ]]
-WDRBD Architecture
