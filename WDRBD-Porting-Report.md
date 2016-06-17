@@ -2,7 +2,7 @@
 
 
 ### Overviews
-DRBD (Distributed Replicated Block Device) is a block-level disk replication software for Linux has been developed by Linbit company. This product has a high reputation in the storage replication world. Many  Linux users use this product. It provides the disk mirroring as network based raid-1.
+DRBD is a block-level disk replication software for Linux has been developed by Linbit company. This product has a high reputation in the storage replication world. Many  Linux users use this product. It provides the disk mirroring as network based raid-1.
 
 On Windows market, there is no such similar replication products with free. DRBD is open source with a GNU license. So, We have ported the DRBD for Windows verson more than 2 years  investing a lot of development costs. Hereafter we call this program WDRBD.
 WDRBD supports most of the features of the Linux DRBD and maintained compatibility. It provides a robust replication solution for Windows users . It can cooperate with various HA or cluster software on Windows. In particular, It can cooperate with MCCS (www.mantech.co.kr) which is famous HA Cluster in Asian.
