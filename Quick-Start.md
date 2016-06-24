@@ -37,7 +37,7 @@
 - and **you should do it "drbdcon /nagle_disable r0". (disable TCP nagle config)**
 
 ##### init
-- open command line with admin privilege.
+- open command line with **admin privilege (always required)**.
 - drbdadm create-md r0 on each nodes
 - at this point, initialize is done.
 
