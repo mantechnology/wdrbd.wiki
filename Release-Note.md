@@ -15,7 +15,7 @@
 
 [DW-907] - fix SyncTarget resync problem issue. 
 
-[DW-917] - fix oos value is negative.
+[DW-917] - fix oos issue(negative value).
 
 [DW-918] - fix "Failed to RegCreateKeyEx( ). Status(0x5)" error
 
