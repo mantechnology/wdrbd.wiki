@@ -14,3 +14,4 @@ Thank you.
 
 ### [downloads](https://mantech.jira.com/wiki/display/WDRBDV9/Downloads)
 
+### [Release Note](https://github.com/mantechnology/wdrbd/wiki/Release-Note)
