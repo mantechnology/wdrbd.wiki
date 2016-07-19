@@ -7,29 +7,48 @@
 # 1.1.7 
 ## Bug
 [DW-1046] - fix hang while drbdsetup down
+
 [DW-1049] - fix crash while drbd_adm_attach
+
 [DW-1051] - fix crash . loglink memory overflow
+
 [DW-1061] - DV Violation wait at dispatch level
+
 ## Improvement
 [DW-996] - Improve connection fail in case of Disk size's differency 
+
 
 
 # 1.1.6
 ## Bug
 [DW-926] - fix call SB Handler
+
 [DW-956] - after intial config, leave outdated
+
 [DW-979] - fix sync freeze while secondary node's up/down repeatedly
+
 [DW-980] - fix sync freeze after secondary reconnect
+
 [DW-1010] - fix install fail issue on unicode user account name
+
 [DW-1011] - fix OOS remaining after Secondary power reset in 1:1 Async 
+
 [DW-1012] - fix primary OOS remaining after io stress on AHEAD mode
+
 [DW-1015] - fix crash(WskSend NULL dereference) while reboot
+
 [DW-1017] - fix switch-over fail on Mirror Disk resource 
+
 [DW-1024] - fix replication problem on Shared volume config 
+
 [DW-1029] - fix loglink crash
+
 [DW-1030] - fix resync problem in case of 1:1 Outdated node
+
 [DW-1036] - fix Loglink wait at completion routine
+
 [DW-1039] - adjust c-plan-ahead default value
+
 ## Task
 [DW-1016] - LDRBD patch 2de4880 to 605195a
 
