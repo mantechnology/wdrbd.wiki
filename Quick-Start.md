@@ -14,20 +14,22 @@
 - according to next configuration, edit r0.res
 
 	    resource r0 {
-                resync-rate 100M;
-  		on node1 {
-	     		device    e  minor 2;
-     			disk      e;
-     			meta-disk m "c:/r0_meta.vhd";
-     			address   10.10.0.1:7789;
+                disk { 
+                     resync-rate 100M;
+                }
+  	        on node1 {
+	     	        device    e  minor 2;
+     		        disk      e;
+     		        meta-disk m "c:/r0_meta.vhd";
+     		        address   10.10.0.1:7789;
   		}
 
-  		on node2  {
-     			device    e minor 2;
-     			disk      e;
-     			meta-disk m "c:/r0_meta.vhd";
-     			address   10.10.0.2:7789;
-  		}
+  	        on node2  {
+     		        device    e minor 2;
+     		        disk      e;
+     		        meta-disk m "c:/r0_meta.vhd";
+     		        address   10.10.0.2:7789;
+  	        }
 
 	    }
 
