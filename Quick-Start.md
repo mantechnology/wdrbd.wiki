@@ -14,7 +14,7 @@
 - according to next configuration, edit r0.res
 
 	    resource r0 {
-
+                resync-rate 100M;
   		on node1 {
 	     		device    e  minor 2;
      			disk      e;
