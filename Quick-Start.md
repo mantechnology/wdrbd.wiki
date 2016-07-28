@@ -55,7 +55,7 @@
   	      node2 role:Secondary
     	        peer-disk:Inconsistent
 
-- next, you should initial full-sync on node1
+- next, initial full-sync on node1
 - drbdadm primary --force r0
 
 	    r0 role:Primary
