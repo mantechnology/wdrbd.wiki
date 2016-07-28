@@ -10,7 +10,7 @@
 - reboot required
   
 ##### config
-- open program files/drbd/etc/drbd.d/r0.res file, if doesn't exist, rename a r0.res.sample to r0.res
+- create drbd.conf file (Program Files\drbd\etc path), global_common.conf(Program Files\drbd\etc\drbd.d path), r0.res file (Program Files\drbd\etc\drbd.d path)
 - according to next configuration, edit r0.res
 
         resource r0 {
