@@ -13,25 +13,25 @@
 - open program files/drbd/etc/drbd.d/r0.res file, if doesn't exist, rename a r0.res.sample to r0.res
 - according to next configuration, edit r0.res
 
-	    resource r0 {
+        resource r0 {
                 disk { 
                      resync-rate 100M;
                 }
-  	        on node1 {
+                on node1 {
 	     	        device    e  minor 2;
      		        disk      e;
      		        meta-disk m "c:/r0_meta.vhd";
      		        address   10.10.0.1:7789;
-  		}
+                }
 
-  	        on node2  {
-     		        device    e minor 2;
-     		        disk      e;
-     		        meta-disk m "c:/r0_meta.vhd";
-     		        address   10.10.0.2:7789;
-  	        }
+                on node2  {
+     	                device    e minor 2;
+     	                disk      e;
+     	                meta-disk m "c:/r0_meta.vhd";
+     	                address   10.10.0.2:7789;
+                }
 
-	    }
+        }
 
 - "minor 2" means volume index number.(c: volume is minor 0, d: volume is minor 1, and e: is minor 2)
 - node1,node2 in the configurations means hostname.
