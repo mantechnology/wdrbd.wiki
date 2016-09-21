@@ -1,7 +1,7 @@
 ### QnA
 Go to the Isssues menu. You can ask a question about WDRBD's all issues .(https://github.com/mantechnology/wdrbd/issues)
 
-In your Question, **WDRBD configuration file**, **drbdlog (just type in command line) is required**.
+In your Question, **WDRBD version (drbdcon /s), WDRBD configuration file**, **drbdlog (just type in command line) is required**.
 
 Thank you.
 
