@@ -34,6 +34,7 @@
         }
 
 - "minor 2" means volume index number.(c: volume is minor 0, d: volume is minor 1, and e: is minor 2)
+**- Caution : meta disk is required with no file system(RAW volume).**
 - node1,node2 in the configurations means hostname.
 - this should be done on each nodes.
 - and **you should do it "drbdcon /nagle_disable r0". (disable TCP nagle config)**
