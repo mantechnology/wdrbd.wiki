@@ -12,6 +12,5 @@ Thank you.
 
 ### [WDRBD User's Guide](https://github.com/mantechnology/wdrbd/wiki/WDRBD-User's-Guide)
 
-### [Downloads](https://github.com/mantechnology/wdrbd/releases)
+### [Downloads & Release Note](https://github.com/mantechnology/wdrbd/releases)
 
-### [Release Note](https://github.com/mantechnology/wdrbd/wiki/Release-Note)
