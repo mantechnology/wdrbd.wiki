@@ -14,9 +14,7 @@
 - edit r0.res : following example
 
         resource r0 {
-                disk { 
-                     resync-rate 100M;
-                }
+                
                 on node1 {
 	     	        device    e  minor 2;
      		        disk      e;
