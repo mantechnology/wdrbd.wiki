@@ -11,7 +11,7 @@
   
 ##### config
 - create drbd.conf file (Program Files\drbd\etc path), global_common.conf(Program Files\drbd\etc\drbd.d path), r0.res file (Program Files\drbd\etc\drbd.d path)
-- according to next configuration, edit r0.res
+- edit r0.res : following example
 
         resource r0 {
                 disk { 
