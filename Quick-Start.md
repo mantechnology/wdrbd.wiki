@@ -39,7 +39,6 @@
 
 - node1,node2 in the configurations means hostname.
 - this should be done on each nodes.
-- and **you should do it "drbdcon /nagle_disable r0". (disable TCP nagle config)**
 
 ##### init
 - open command line with **admin privilege (always required)**.
