@@ -1,6 +1,6 @@
 ##### ready
 - 1:2 (3 node) replication Environment
-- Windows Server 2008 R2(7,8,8.1,10) or higher 
+- Windows Server 2008 R2(7,8,8.1,10,2012,2016) or higher 
 - a replication volume(letter e:, size:5G) and meta-disk volume(letter f:, size 1G) must be prepared on all nodes
 - each node should be connected to each other in physical LAN or VM Network Environment
 - Configure IP Address / Host name (static IP Address is recommended)
