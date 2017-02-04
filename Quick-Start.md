@@ -20,6 +20,7 @@
      		        disk      e;
      		        meta-disk f;
      		        address   10.10.0.1:7789;
+                        node-id   0;
                 }
 
                 on node2  {
@@ -27,6 +28,7 @@
      	                disk      e;
      	                meta-disk f;
      	                address   10.10.0.2:7789;
+                        node-id   1;
                 }
 
                 on node3  {
@@ -34,6 +36,7 @@
      	                disk      e;
      	                meta-disk f;
      	                address   10.10.0.3:7789;
+                        node-id   2;
                 }
                 connection-mesh {
                         hosts node1 node2 node3;
