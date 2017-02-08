@@ -51,7 +51,7 @@
 - this should be done on each nodes.
 
 ##### Init meta-disk
-- open command line with **admin privilege (always required)**.
+- open a command line with **admin privilege (always required)**.
 - drbdadm create-md r0 on each nodes
 
 
