@@ -1,1 +1,1 @@
-![Netlink](wdrbd/doc/img/netlink.png)
+![Netlink](https://github.com/mantechnology/wdrbd/blob/master/doc/img/netlink.png)
