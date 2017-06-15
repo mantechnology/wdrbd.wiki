@@ -1,5 +1,5 @@
 ### QnA
-Go to the Isssues menu. You can ask a question about WDRBD's all issues .(https://github.com/mantechnology/wdrbd/issues)
+You can ask a question about WDRBD's all issues .(https://github.com/mantechnology/wdrbd/issues)
 
 In your Question, **WDRBD version (drbdcon /s), WDRBD configuration file**, **drbdlog (just 'drbdlog' in command line) is required**.
 
