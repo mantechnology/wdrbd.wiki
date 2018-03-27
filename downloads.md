@@ -1,1 +1,1 @@
-[WDRBD downloads](https://mantech.jira.com/wiki/display/WDRBDV9/Downloads)
+[WDRBD downloads](https://github.com/mantechnology/wdrbd/releases)
