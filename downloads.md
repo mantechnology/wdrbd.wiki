@@ -1,1 +1,0 @@
-[WDRBD downloads](https://github.com/mantechnology/wdrbd/releases)
