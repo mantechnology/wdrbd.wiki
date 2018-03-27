@@ -1,7 +1,7 @@
 ### Plan
 The latest version released to date is WDRBD 1.5.2 (2018.3.27)
 
-In the future, WDRBD will be improved and provided with many features such as growing online volume, performance improvement for massive I/O, replication performance monitoring, and OS volume replication, etc. (sooner or later)
+In the future, WDRBD will be improved and provided with many features such as growing online volume, performance improvement for massive I/O, replication performance monitoring, and OS volume replication, etc.
 
 However, the most important consideration for us is the stability and replication integrity of WDRBD. These features will not be delivered with reduced reliability. Based on our policy, WDRBD has already proven its stability by acquiring many installations and applications for large enterprise infrastructures.
 
