@@ -14,4 +14,4 @@ Thank you.
 ### [WDRBD User's Guide](https://github.com/mantechnology/wdrbd/wiki/WDRBD-User's-Guide)
 
 ### [Downloads & Release Note](https://github.com/mantechnology/wdrbd/releases)
-% The WDRBD installation package after version 1.5.5 is not available to download via github (please contact wdrbd@mantech.co.kr)
+**The WDRBD installation package after version 1.5.5 is not available to download via github. please contact wdrbd@mantech.co.kr**
